@@ -64,4 +64,4 @@ Unit tests (JUnit 4) are in `src/test`.
 
 ## License
 
-[MIT](LICENSE)
+[CC0 1.0](LICENSE): public domain. Use it, change it and ship it however you like; no credit needed.
